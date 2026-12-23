@@ -2,7 +2,10 @@
 
 Trang ôn thi học sinh giỏi Tin học cấp 2, có tiếng Việt (`index.html`), tiếng Anh (`en.html`) và tiếng Séc (`cs.html`).
 
-- 100 dạng bài: khẩu quyết, animation từng bước, code mẫu C++, ví dụ, 635 bài luyện có link
+- 100 dạng bài: khẩu quyết, code mẫu C++, ví dụ, 635 bài luyện có link
+- 100 mô phỏng từng bước: ý cốt lõi, bước then chốt, dòng code đang chạy, phóng to toàn màn hình
+- Thi thử tính giờ: 5 bài, 150 phút, chấm và chỉ ra dạng cần ôn
+- Lịch ôn tới ngày thi, mã tiến độ để chuyển máy hoặc gửi thầy cô, bản in A4
 - Wiki tương tác 114 bài: C++ từ gốc, STL, thuật toán, kỹ năng đi thi
 - Luyện phản xạ: bắt lỗi, đoán kết quả, nhìn đề đoán dạng
 - Viết code C++ và chấm ngay trong trình duyệt: 100 bài. Code không gửi đi đâu.
